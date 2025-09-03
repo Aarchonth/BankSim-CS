@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\bin\Debug\net8.0\BankSim-CS.exe
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\bin\Debug\net8.0\BankSim-CS.deps.json
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\bin\Debug\net8.0\BankSim-CS.runtimeconfig.json
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\bin\Debug\net8.0\BankSim-CS.dll
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\bin\Debug\net8.0\BankSim-CS.pdb
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\BankSim-CS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\BankSim-CS.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\BankSim-CS.AssemblyInfo.cs
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\BankSim-CS.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\BankSim-CS.dll
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\refint\BankSim-CS.dll
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\BankSim-CS.pdb
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\BankSim-CS.genruntimeconfig.cache
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\ref\BankSim-CS.dll
