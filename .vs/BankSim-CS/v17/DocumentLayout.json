@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|c:\\users\\user\\desktop\\c#  - streamwriterreader\\banksim-cs\\banksim-cs\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|solutionrelative:banksim-cs\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|c:\\users\\user\\desktop\\c#  - streamwriterreader\\banksim-cs\\banksim-cs\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|solutionrelative:banksim-cs\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|c:\\users\\user\\desktop\\c#  - streamwriterreader\\banksim-cs\\banksim-cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|solutionrelative:banksim-cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|c:\\users\\user\\desktop\\c#  - streamwriterreader\\banksim-cs\\banksim-cs\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|solutionrelative:banksim-cs\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|c:\\users\\user\\desktop\\c#  - streamwriterreader\\banksim-cs\\banksim-cs\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,12 +23,8 @@
       "RelativeMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|solutionrelative:banksim-cs\\userinteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|c:\\users\\user\\desktop\\c#  - streamwriterreader\\banksim-cs\\banksim-cs\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|solutionrelative:banksim-cs\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|c:\\users\\user\\desktop\\c#  - streamwriterreader\\banksim-cs\\banksim-cs\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|solutionrelative:banksim-cs\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|c:\\users\\user\\desktop\\c#  - streamwriterreader\\banksim-cs\\banksim-cs\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A269156E-3424-4750-A16E-6E04B6CA7998}|BankSim-CS\\BankSim-CS.csproj|solutionrelative:banksim-cs\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,21 +34,25 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "Customer.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\BankSim-CS\\Customer.cs",
               "RelativeDocumentMoniker": "BankSim-CS\\Customer.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\BankSim-CS\\Customer.cs",
               "RelativeToolTip": "BankSim-CS\\Customer.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAApwBoAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBsAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-02T15:01:08.308Z",
               "EditorCaption": ""
@@ -61,61 +65,62 @@
               "RelativeDocumentMoniker": "BankSim-CS\\Program.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\BankSim-CS\\Program.cs",
               "RelativeToolTip": "BankSim-CS\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T14:59:20.66Z"
+              "WhenOpened": "2025-09-02T14:59:20.66Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Transaction.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\BankSim-CS\\Transaction.cs",
               "RelativeDocumentMoniker": "BankSim-CS\\Transaction.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\BankSim-CS\\Transaction.cs",
               "RelativeToolTip": "BankSim-CS\\Transaction.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T15:09:27.611Z"
+              "WhenOpened": "2025-09-02T15:09:27.611Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "UserInteraction.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\BankSim-CS\\UserInteraction.cs",
               "RelativeDocumentMoniker": "BankSim-CS\\UserInteraction.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\BankSim-CS\\UserInteraction.cs",
               "RelativeToolTip": "BankSim-CS\\UserInteraction.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T15:19:11.67Z"
+              "WhenOpened": "2025-09-02T15:19:11.67Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "Account.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\BankSim-CS\\Account.cs",
               "RelativeDocumentMoniker": "BankSim-CS\\Account.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\BankSim-CS\\Account.cs",
               "RelativeToolTip": "BankSim-CS\\Account.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T15:02:34.05Z"
+              "WhenOpened": "2025-09-02T15:02:34.05Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "Bank.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\BankSim-CS\\Bank.cs",
               "RelativeDocumentMoniker": "BankSim-CS\\Bank.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\C#  - StreamWriterReader\\BankSim-CS\\BankSim-CS\\Bank.cs",
               "RelativeToolTip": "BankSim-CS\\Bank.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T15:00:31.458Z"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+              "WhenOpened": "2025-09-02T15:00:31.458Z",
+              "EditorCaption": ""
             }
           ]
         }

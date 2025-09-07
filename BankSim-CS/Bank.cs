@@ -14,5 +14,10 @@ namespace BankSim_CS
         public void AddAccount(Account account) { 
         Accounts.Add(account);
         }
+        public void Transfer(Account from, Account to, int amount)
+        {
+            from.Withdraw(amount);
+            to.deposit(amount);
+        }
     }
 }

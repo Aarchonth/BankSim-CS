@@ -12,3 +12,4 @@ C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\n
 C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\BankSim-CS.pdb
 C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\BankSim-CS.genruntimeconfig.cache
 C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\ref\BankSim-CS.dll
+C:\Users\user\Desktop\C#  - StreamWriterReader\BankSim-CS\BankSim-CS\obj\Debug\net8.0\BankSim-CS.sourcelink.json

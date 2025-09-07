@@ -14,7 +14,7 @@ namespace BankSim_CS
 
         public List<Account> CustomerAccounts = new List<Account> ();
 
-        public void OpenAccount(Bank bank, Customer customer)
+        public Account OpenAccount(Bank bank,Customer customer)
         {
             Account account = new Account { 
             AccountNumber = "0A",
@@ -23,6 +23,11 @@ namespace BankSim_CS
             };
             CustomerAccounts.Add(account);
             bank.AddAccount(account);
+            return account;
+        }
+        public void showBalance(Account account)
+        {
+            Console.WriteLine($"{account.Balance}");
         }
     }
 }

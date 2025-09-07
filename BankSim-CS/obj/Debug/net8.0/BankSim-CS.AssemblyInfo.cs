@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BankSim-CS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+17ec49b296075556505ed8b536eb43c1fcfcf71c")]
 [assembly: System.Reflection.AssemblyProductAttribute("BankSim-CS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BankSim-CS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
